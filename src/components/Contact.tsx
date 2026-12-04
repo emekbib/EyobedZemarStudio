@@ -101,7 +101,13 @@ export default function Contact() {
                   <div className="flex items-center gap-2 bg-red-500/10 border border-red-500/20 rounded-xl px-4 py-3 mb-4">
                     <AlertCircle className="w-4 h-4 text-red-400 flex-shrink-0" />
                     <p className="font-manrope text-sm text-red-300">
-                      Something went wrong. Please try again or email eyobedtho@gmail.com
+                      Something went wrong. Please try again or email{' '}
+                      <a
+                        href="mailto:eyobedtho@gmail.com"
+                        className="underline hover:text-accent transition-colors"
+                      >
+                        eyobedtho@gmail.com
+                      </a>
                     </p>
                   </div>
                 )}
