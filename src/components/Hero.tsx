@@ -23,7 +23,7 @@ export default function Hero() {
             </div>
 
             <h1 className="font-manrope font-bold text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight text-dark text-balance">
-              Where <span className="text-primary">sound</span> meets
+              Where <span className="text-primary font-serif italic font-normal">Sound</span> meets
               <br />
               <span className="relative inline-block">
                 craft
@@ -34,8 +34,8 @@ export default function Hero() {
                 >
                   <path
                     d="M2 9C50 3 150 3 198 9"
-                    stroke="#0b8d8a"
-                    strokeWidth="3"
+                    stroke="#F3E2A3"
+                    strokeWidth="3.5"
                     strokeLinecap="round"
                   />
                 </svg>
@@ -55,7 +55,7 @@ export default function Hero() {
             <div className="flex flex-wrap items-center gap-4 mt-10">
               <a
                 href="#contact"
-                className="group bg-dark text-cream font-manrope font-bold px-7 py-4 rounded-full flex items-center gap-2 hover:bg-primary hover:text-dark transition-all"
+                className="group bg-primary text-cream font-manrope font-bold px-7 py-4 rounded-full flex items-center gap-2 hover:bg-dark hover:text-cream transition-all"
               >
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 Start Your Project
@@ -124,7 +124,7 @@ export default function Hero() {
             </div>
 
             {/* Floating badge */}
-            <div className="absolute -top-4 -right-4 bg-primary text-dark rounded-2xl px-5 py-3 shadow-xl rotate-3 animate-fade-in delay-500">
+            <div className="absolute -top-4 -right-4 bg-accent text-primary rounded-2xl px-5 py-3 shadow-xl rotate-3 animate-fade-in delay-500">
               <p className="font-manrope font-bold text-sm">Est. 2014</p>
             </div>
           </div>

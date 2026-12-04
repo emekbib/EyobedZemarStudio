@@ -56,19 +56,19 @@ export default function Contact() {
 
   return (
     <section id="contact" className="py-24 md:py-32 bg-dark text-cream relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px]" />
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full blur-[120px] bg-[rgba(243,226,163,0.3)]" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-light-orange/5 rounded-full blur-[100px]" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Header */}
         <div className="text-center mb-16 animate-fade-up">
-          <p className="font-manrope text-sm font-medium text-primary tracking-widest uppercase mb-4">
+          <p className="font-manrope text-sm font-medium text-accent tracking-widest uppercase mb-4">
             Get in Touch
           </p>
           <h2 className="font-manrope font-bold text-4xl md:text-5xl leading-tight tracking-tight text-balance">
             Let's create
             <br />
-            <span className="text-primary">something together.</span>
+            <span className="text-accent">something together.</span>
           </h2>
           <p className="font-manrope text-cream/50 max-w-xl mx-auto mt-6 leading-relaxed">
             Whether you're ready to produce your next song, book a recording
@@ -101,7 +101,13 @@ export default function Contact() {
                   <div className="flex items-center gap-2 bg-red-500/10 border border-red-500/20 rounded-xl px-4 py-3 mb-4">
                     <AlertCircle className="w-4 h-4 text-red-400 flex-shrink-0" />
                     <p className="font-manrope text-sm text-red-300">
-                      Something went wrong. Please try again or email eyobedtho@gmail.com
+                      Something went wrong. Please try again or email{' '}
+                      <a
+                        href="mailto:eyobedtho@gmail.com"
+                        className="underline hover:text-accent transition-colors"
+                      >
+                        eyobedtho@gmail.com
+                      </a>
                     </p>
                   </div>
                 )}
@@ -143,11 +149,10 @@ export default function Contact() {
                           type="button"
                           key={service}
                           onClick={() => setForm({ ...form, service })}
-                          className={`font-manrope text-sm font-medium rounded-full px-4 py-2.5 border transition-all ${
-                            selected
-                              ? 'bg-primary/15 border-primary/40 text-cream'
-                              : 'bg-dark/40 border-cream/10 text-cream/50 hover:border-cream/20'
-                          }`}
+                          className={`font-manrope text-sm font-medium rounded-full px-4 py-2.5 border transition-all ${selected
+                            ? 'bg-accent/15 border-accent/50 text-accent'
+                            : 'bg-dark/40 border-cream/10 text-cream/50 hover:border-cream/20'
+                            }`}
                         >
                           {service}
                         </button>
@@ -158,7 +163,7 @@ export default function Contact() {
                     type="hidden"
                     required
                     value={form.service}
-                    onChange={() => {}}
+                    onChange={() => { }}
                   />
                 </div>
 
@@ -178,7 +183,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={submitting || !form.service}
-                  className="w-full bg-primary hover:bg-primary/90 disabled:opacity-50 text-dark font-manrope font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all hover:gap-3 group"
+                  className="w-full bg-accent hover:bg-primary disabled:opacity-50 text-dark hover:text-cream font-manrope font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all hover:gap-3 group"
                 >
                   {submitting ? 'Submitting…' : 'Start Your Project'}
                   {!submitting && <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform" />}

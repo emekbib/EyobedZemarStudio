@@ -22,11 +22,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        scrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
           ? 'bg-cream/90 backdrop-blur-lg shadow-[0_4px_30px_rgba(0,0,0,0.06)] py-3'
           : 'bg-transparent py-5'
-      }`}
+        }`}
     >
       <nav className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
@@ -47,7 +46,7 @@ export default function Navbar() {
                 className="font-manrope text-sm font-medium text-dark/70 hover:text-primary transition-colors relative group"
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all group-hover:w-full" />
               </a>
             </li>
           ))}
@@ -56,7 +55,7 @@ export default function Navbar() {
         {/* CTA */}
         <a
           href="#contact"
-          className="hidden md:inline-flex bg-dark text-cream font-manrope text-sm font-bold px-5 py-2.5 rounded-full hover:bg-primary hover:text-dark transition-all"
+          className="hidden md:inline-flex bg-dark text-cream font-manrope text-sm font-bold px-5 py-2.5 rounded-full hover:bg-primary hover:text-cream transition-all"
         >
           Get in Touch
         </a>
