@@ -63,12 +63,12 @@ function VideoCard({ project }: { project: Project }) {
           className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
         />
         <div className="absolute inset-0 flex items-center justify-center bg-dark/30 group-hover:bg-dark/20 transition-all">
-          <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center group-hover:scale-110 transition-transform">
+          <div className="w-14 h-14 rounded-full bg-accent flex items-center justify-center group-hover:scale-110 transition-transform">
             <Play className="w-6 h-6 text-dark fill-dark ml-1" />
           </div>
         </div>
         {project.album && (
-          <span className="absolute top-3 left-3 bg-primary text-dark rounded-full px-3 py-1.5 font-manrope text-xs font-bold">
+          <span className="absolute top-3 left-3 bg-accent text-dark rounded-full px-3 py-1.5 font-manrope text-xs font-bold">
             Live Album
           </span>
         )}
@@ -122,11 +122,11 @@ export default function Portfolio() {
           >
             <div className="flex items-center justify-between p-6 md:p-8">
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0">
-                  <Music2 className="w-6 h-6 text-primary" />
+                <div className="w-12 h-12 rounded-xl bg-accent/15 flex items-center justify-center flex-shrink-0">
+                  <Music2 className="w-6 h-6 text-accent" />
                 </div>
                 <div>
-                  <p className="font-manrope text-xs text-primary tracking-wide uppercase mb-1">Featured Production</p>
+                  <p className="font-manrope text-xs text-accent tracking-wide uppercase mb-1">Featured Production</p>
                   <h3 className="font-manrope font-bold text-xl md:text-2xl">Yohannes Girma — "Geremegn Madani" Live Album</h3>
                 </div>
               </div>
@@ -153,7 +153,7 @@ export default function Portfolio() {
                           className="w-full h-full object-cover"
                         />
                         <div className="absolute inset-0 flex items-center justify-center bg-dark/40 group-hover:bg-dark/20 transition-all">
-                          <Play className="w-4 h-4 text-primary fill-primary" />
+                          <Play className="w-4 h-4 text-accent fill-none" />
                         </div>
                       </div>
                       <div className="min-w-0">
@@ -174,11 +174,10 @@ export default function Portfolio() {
             <button
               key={cat}
               onClick={() => setCategory(cat)}
-              className={`font-manrope font-bold text-sm px-6 py-3 rounded-full transition-all ${
-                category === cat
-                  ? 'bg-dark text-cream'
-                  : 'bg-white text-dark/60 border border-dark/10 hover:border-primary/30'
-              }`}
+              className={`font-manrope font-bold text-sm px-6 py-3 rounded-full transition-all ${category === cat
+                ? 'bg-dark text-cream'
+                : 'bg-white text-dark/60 border border-dark/10 hover:border-primary/30'
+                }`}
             >
               {CATEGORY_LABELS[cat]}
             </button>
@@ -213,11 +212,11 @@ export default function Portfolio() {
                 rel="noopener noreferrer"
                 className="group flex items-center gap-2.5 bg-dark/5 hover:bg-primary rounded-full px-6 py-3.5 transition-all"
               >
-                <link.icon className="w-5 h-5 text-dark/60 group-hover:text-dark transition-colors" />
-                <span className="font-manrope font-bold text-sm text-dark/70 group-hover:text-dark transition-colors">
+                <link.icon className="w-5 h-5 text-dark/60 group-hover:text-cream transition-colors" />
+                <span className="font-manrope font-bold text-sm text-dark/70 group-hover:text-cream transition-colors">
                   {link.label}
                 </span>
-                <ExternalLink className="w-3.5 h-3.5 text-dark/40 group-hover:text-dark transition-colors" />
+                <ExternalLink className="w-3.5 h-3.5 text-dark/40 group-hover:text-cream transition-colors" />
               </a>
             ))}
           </div>
@@ -227,7 +226,7 @@ export default function Portfolio() {
         <div className="text-center mt-12 animate-fade-up">
           <a
             href="#contact"
-            className="inline-flex bg-dark text-cream font-manrope font-bold px-7 py-4 rounded-full hover:bg-primary hover:text-dark transition-all"
+            className="inline-flex bg-dark text-cream font-manrope font-bold px-7 py-4 rounded-full hover:bg-primary hover:text-cream transition-all"
           >
             Start a Project
           </a>

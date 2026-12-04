@@ -63,14 +63,14 @@ export default function Services() {
             >
               <div className="flex items-start justify-between mb-6">
                 <div className="flex items-center gap-3">
-                  <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary transition-all">
+                  <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-accent transition-all">
                     <service.icon className="w-5 h-5 text-primary group-hover:text-dark transition-colors" />
                   </div>
                   <span className="font-manrope font-bold text-sm text-primary/40">
                     {service.num}
                   </span>
                 </div>
-                <div className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center group-hover:bg-primary transition-all">
+                <div className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center group-hover:bg-accent transition-all">
                   <ArrowUpRight className="w-5 h-5 text-dark/40 group-hover:text-dark group-hover:rotate-45 transition-all" />
                 </div>
               </div>

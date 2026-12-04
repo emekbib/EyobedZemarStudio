@@ -71,7 +71,7 @@ export default function Lessons() {
               style={{ animationDelay: `${i * 0.1}s` }}
             >
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary transition-all">
+                <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-accent transition-all">
                   <span className="font-manrope font-bold text-sm text-primary group-hover:text-dark transition-colors">
                     {skill.num}
                   </span>
@@ -104,7 +104,7 @@ export default function Lessons() {
           <div>
             <a
               href="#contact"
-              className="inline-flex bg-dark text-cream font-manrope font-bold px-8 py-4 rounded-full hover:bg-primary hover:text-dark transition-all items-center gap-2 group"
+              className="inline-flex bg-dark text-cream font-manrope font-bold px-8 py-4 rounded-full hover:bg-primary hover:text-cream transition-all items-center gap-2 group"
             >
               Book a Guitar Lesson
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -125,7 +125,7 @@ export default function Lessons() {
               >
                 <div className="flex gap-1 mb-4">
                   {Array.from({ length: t.rating }).map((_, idx) => (
-                    <Star key={idx} className="w-4 h-4 fill-primary text-primary" />
+                    <Star key={idx} className="w-4 h-4 fill-accent text-[#c9ae52]" />
                   ))}
                 </div>
                 <p className="font-manrope text-dark/70 leading-relaxed mb-6 italic">

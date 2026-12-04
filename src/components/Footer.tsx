@@ -21,28 +21,28 @@ export default function Footer() {
             <div className="flex gap-3 mt-6">
               <a
                 href="#"
-                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-primary transition-all group"
+                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-accent transition-all group"
                 aria-label="Instagram"
               >
                 <Instagram className="w-4 h-4 text-dark/60 group-hover:text-dark transition-colors" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-primary transition-all group"
+                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-accent transition-all group"
                 aria-label="YouTube"
               >
                 <Youtube className="w-4 h-4 text-dark/60 group-hover:text-dark transition-colors" />
               </a>
               <a
                 href="mailto:eyobedtho@gmail.com"
-                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-primary transition-all group"
+                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-accent transition-all group"
                 aria-label="Email"
               >
                 <Mail className="w-4 h-4 text-dark/60 group-hover:text-dark transition-colors" />
               </a>
               <a
                 href="tel:+15551234567"
-                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-primary transition-all group"
+                className="w-10 h-10 rounded-full bg-dark/5 flex items-center justify-center hover:bg-accent transition-all group"
                 aria-label="Phone"
               >
                 <Phone className="w-4 h-4 text-dark/60 group-hover:text-dark transition-colors" />
@@ -111,7 +111,7 @@ export default function Footer() {
             className="flex items-center gap-2 font-manrope text-xs text-dark/40 hover:text-primary transition-colors group"
           >
             Back to top
-            <span className="w-7 h-7 rounded-full bg-dark/5 flex items-center justify-center group-hover:bg-primary transition-all">
+            <span className="w-7 h-7 rounded-full bg-dark/5 flex items-center justify-center group-hover:bg-accent transition-all">
               <ArrowUp className="w-3.5 h-3.5" />
             </span>
           </a>

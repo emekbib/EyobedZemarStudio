@@ -30,7 +30,7 @@ export default function About() {
               className="font-manrope font-bold text-lg text-cream/30 mx-8 flex items-center gap-8"
             >
               {item}
-              <span className="text-primary">/</span>
+              <span className="text-accent">/</span>
             </span>
           ))}
         </div>
@@ -40,13 +40,13 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left: Heading + copy + founder */}
           <div className="animate-fade-up">
-            <p className="font-manrope text-sm font-medium text-primary tracking-widest uppercase mb-4">
+            <p className="font-manrope text-sm font-medium text-accent tracking-widest uppercase mb-4">
               About the Studio
             </p>
             <h2 className="font-manrope font-bold text-4xl md:text-5xl leading-tight tracking-tight text-balance">
               A space built for
               <br />
-              <span className="text-primary">creative sound.</span>
+              <span className="text-accent">creative sound.</span>
             </h2>
             <div className="mt-8 space-y-4">
               <p className="font-manrope text-cream/60 text-lg leading-relaxed">
@@ -71,7 +71,7 @@ export default function About() {
 
             {/* Founder */}
             <div className="mt-8 pt-8 border-t border-cream/10">
-              <p className="font-manrope text-sm text-primary tracking-wide uppercase mb-2">
+              <p className="font-manrope text-sm text-cream/50 tracking-wide uppercase mb-2">
                 Founded by
               </p>
               <p className="font-manrope font-bold text-xl text-cream">Eyobed Thomas</p>
@@ -100,8 +100,8 @@ export default function About() {
                   key={i}
                   className="bg-cream/5 border border-cream/10 rounded-2xl p-6 hover:bg-cream/10 hover:border-primary/30 transition-all group"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                    <card.icon className="w-6 h-6 text-primary" />
+                  <div className="w-12 h-12 rounded-xl bg-accent/15 flex items-center justify-center mb-4 group-hover:bg-accent/25 transition-colors">
+                    <card.icon className="w-6 h-6 text-accent" />
                   </div>
                   <h3 className="font-manrope font-bold text-lg text-cream mb-2">
                     {card.title}
